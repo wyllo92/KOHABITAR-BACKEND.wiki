@@ -1,0 +1,131 @@
+# 🏢 Kohabitar Cloud – Sistema Integral para la Gestión de Propiedad Horizontal
+Plataforma Web + App Móvil + API Centralizada
+
+# 🌟 Descripción General
+
+Kohabitar Cloud es un sistema web y móvil diseñado para optimizar la gestión del conjunto residencial Las Margaritas, ubicado en la localidad de Kennedy.
+
+El sistema centraliza procesos clave de administración, seguridad y comunicación entre residentes y administradores. Su propósito es mejorar la organización del conjunto, facilitar la toma de decisiones y ofrecer herramientas modernas desde cualquier dispositivo.
+
+Kohabitar Cloud permite realizar procesos de manera eficiente, unificar la información y fortalecer la seguridad interna mediante monitoreo y sincronización en tiempo real.
+
+# 🚀 Objetivo General
+
+Diseñar, desarrollar e implementar una aplicación web y móvil multiplataforma (Flutter + Web) conectada a un backend Node.js, que permita la gestión integral de la propiedad horizontal desde cualquier dispositivo.
+
+# 🎯 Objetivos Específicos
+
+Crear interfaces web y móviles intuitivas para los roles de administrador, residente y vigilante.
+
+Sincronizar el backend con ambos frontends mediante API REST.
+
+Implementar módulos clave:
+
+* Gestión de Usuarios
+
+* Gestión de Parqueaderos
+
+* Gestión de Pagos
+
+* PQRS
+
+* Visitas
+
+* Gestión de Paquetes
+
+* Garantizar seguridad de datos y comunicación estable en tiempo real.
+
+# 🌀 Pregunta Problema
+
+¿Cómo puede una aplicación web y móvil garantizar seguridad de datos y optimizar la comunicación entre residentes y administración mediante sincronización en tiempo real?
+
+# 🧩 Arquitectura del Sistema
+<img width="575" height="166" alt="Captura de pantalla 2025-11-25 230338" src="https://github.com/user-attachments/assets/7964e5d9-19ed-4586-8cb4-85b78568f8c8" />
+
+# 🛠️ Stack Tecnológico
+
+* 🌐 Frontend Web
+
+HTML, JavaScript, Bootstrap
+
+* 📱 Aplicación Móvil
+
+Flutter
+
+Google Fonts
+
+Material Design 3
+
+* 🖥️ Backend / API
+
+Node.js + Express
+
+JWT Authentication
+
+Arquitectura MVC
+
+* 🗄️ Base de Datos
+
+MySQL
+
+* 📦 Despliegue
+
+Debian-13.1.0
+
+# 📦 Módulos del Sistema
+
+
+👤 Gestión de Usuarios
+
+Login, registro, roles (admin y residente).
+
+
+🅿️ Gestión de Parqueaderos
+
+Asignación de espacios, visitantes, estados y control visual del parqueadero.
+
+
+💳 Gestión de Pagos
+
+Consulta, facturación y pagos.
+
+
+📬 PQRS
+
+Envió, seguimiento y respuestas de solicitudes.
+
+
+🎟️ Visitas
+
+Registro y control.
+
+
+📦 Paquetes
+
+Registro, notificación de entregas y control por residente.
+
+# 📈 Fases del Proyecto
+
+* Fase 1: Planeación y Análisis
+
+Requisitos, casos de uso, selección tecnológica.
+
+* Fase 2: Diseño
+
+Arquitectura, prototipos web/móvil, diagramas, endpoints.
+
+* Fase 3: Desarrollo
+
+Implementación de todos los módulos en ambas plataformas.
+
+* Fase 4: Integración y Sincronización
+
+Consumo de API, notificaciones, WebSockets.
+
+* Fase 5: Pruebas y Ajustes
+
+Pruebas unitarias, usabilidad, responsividad.
+
+* Fase 6: Entrega y Documentación
+
+Documentación técnica, manuales de usuario y entrega del producto final.
