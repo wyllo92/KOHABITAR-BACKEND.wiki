@@ -133,14 +133,14 @@ Documentación técnica, manuales de usuario y entrega del producto final.
 
 📚 Plan de implantación
 
-[Inventario de condiciones del sistema](https://docs.google.com/document/d/1l2_F-Yx8xd94wr8P4B_VONjwbksVbtVfRVV4-MGG6q4/edit?usp=sharing)
+* [Inventario de condiciones del sistema](https://docs.google.com/document/d/1l2_F-Yx8xd94wr8P4B_VONjwbksVbtVfRVV4-MGG6q4/edit?usp=sharing)
 
-[Plan de implantación - Cronograma](https://docs.google.com/document/d/12SdWWDBPROwuQTvdj3Ertx-e1HQKTERr5bo4z_ioDaI/edit?usp=sharing)
+* [Plan de implantación - Cronograma](https://docs.google.com/document/d/12SdWWDBPROwuQTvdj3Ertx-e1HQKTERr5bo4z_ioDaI/edit?usp=sharing)
 
-[Matriz de riesgos](https://docs.google.com/document/d/1_F5PXHandoQkAZEDfwN-Ivy6ntXjH4XJ3d02ApNI1qI/edit?usp=sharing)
+* [Matriz de riesgos](https://docs.google.com/document/d/1_F5PXHandoQkAZEDfwN-Ivy6ntXjH4XJ3d02ApNI1qI/edit?usp=sharing)
 
-[Checklist de implantación](https://docs.google.com/document/d/10Dbf2BnyTjW9xmJmUiLDiJNR9Pl1bU2siStsAqLoOo8/edit?usp=sharing)
+* [Checklist de implantación](https://docs.google.com/document/d/10Dbf2BnyTjW9xmJmUiLDiJNR9Pl1bU2siStsAqLoOo8/edit?usp=sharing)
 
-[Plan de migración de datos](https://docs.google.com/document/d/1eEXFaw5LFBvh4XTDZedlvd7RfnoS5Glnr4o8tsTOLtU/edit?usp=sharing)
+* [Plan de migración de datos](https://docs.google.com/document/d/1eEXFaw5LFBvh4XTDZedlvd7RfnoS5Glnr4o8tsTOLtU/edit?usp=sharing)
 
-[Plan de pruebas](https://docs.google.com/document/d/1pl_NIlSf2fz5kfmQdIN8Br-RY5SgFiwkQn_cLIOoqgY/edit?usp=sharing)
+* [Plan de pruebas](https://docs.google.com/document/d/1pl_NIlSf2fz5kfmQdIN8Br-RY5SgFiwkQn_cLIOoqgY/edit?usp=sharing)
