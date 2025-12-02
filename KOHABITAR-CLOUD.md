@@ -131,17 +131,39 @@ Pruebas unitarias, usabilidad, responsividad.
 Documentación técnica, manuales de usuario y entrega del producto final.
 
 
+📑 Documentación Técnica
+
+🔧 Especificaciones Técnicas
+
+
+* [Especificaciones técnicas web](https://docs.google.com/document/d/1sS2_vyvkxJ1o90l4rT6aub_t1rg6H3R2/edit?usp=sharing&ouid=117601407263796934548&rtpof=true&sd=true)
+
+
+👤 Casos de uso
+
+[Casos de uso extendido](https://docs.google.com/document/d/1B_0MJfqb6_IX69w5miJtyIEl4xfyVBgg/edit?usp=sharing&ouid=117601407263796934548&rtpof=true&sd=true)
+
+
+🧭 Diagramas del Proyecto
+
+* [Diagrama de despliegue](https://docs.google.com/document/d/1PoJcDSeSX5GBZvDdivvGWhY5apIpHFG5irstlvs4fOk/edit?usp=sharing)
+
+* [Diagrama de clases](https://drive.google.com/file/d/1W9Qo_l4IE6XocFXEWUltpUrYaT_f0-Vh/view?usp=sharing)
+
+* [Diagrama de casos de uso](https://drive.google.com/file/d/1qzmH3w6NMD8DInXawh6PAGrCVdCALT4G/view?usp=sharing)
+
+
 🧪Calidad del Sistema
 
-[Lista de chequeo iso 25010](https://docs.google.com/spreadsheets/d/1vommyRqA_AfGS1mru7Zs84IdOswbs39nL34AC5Hi4yo/edit?usp=sharing)
+* [Lista de chequeo iso 25010](https://docs.google.com/spreadsheets/d/1vommyRqA_AfGS1mru7Zs84IdOswbs39nL34AC5Hi4yo/edit?usp=sharing)
 
-[Documentación API](https://documenter.getpostman.com/view/45716216/2sB34cnh9h#a447ef68-b815-43b4-b702-2b517b71062f)
+* [Documentación API](https://documenter.getpostman.com/view/45716216/2sB34cnh9h#a447ef68-b815-43b4-b702-2b517b71062f)
 
 
 
 📘Manual
 
-[Manual de instalación Maquina Virtual](https://docs.google.com/document/d/1zRK8GwFzqjkQ5gK13KoK7xl3XzJN7kGIZ9RYStxxb8I/edit?usp=sharing)
+* [Manual de instalación Maquina Virtual](https://docs.google.com/document/d/1zRK8GwFzqjkQ5gK13KoK7xl3XzJN7kGIZ9RYStxxb8I/edit?usp=sharing)
 
 
 
