@@ -133,6 +133,8 @@ Documentación técnica, manuales de usuario y entrega del producto final.
 
 🧪Calidad del Sistema
 
+[Lista de chequeo iso 25010](https://docs.google.com/spreadsheets/d/1vommyRqA_AfGS1mru7Zs84IdOswbs39nL34AC5Hi4yo/edit?usp=sharing)
+
 [Documentación API](https://documenter.getpostman.com/view/45716216/2sB34cnh9h#a447ef68-b815-43b4-b702-2b517b71062f)
 
 
