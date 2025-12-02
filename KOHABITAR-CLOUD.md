@@ -130,6 +130,10 @@ Pruebas unitarias, usabilidad, responsividad.
 
 Documentación técnica, manuales de usuario y entrega del producto final.
 
+📘Manual
+
+[Manual de instalación Maquina Virtual](https://docs.google.com/document/d/1zRK8GwFzqjkQ5gK13KoK7xl3XzJN7kGIZ9RYStxxb8I/edit?usp=sharing)
+
 
 📚 Plan de implantación
 
