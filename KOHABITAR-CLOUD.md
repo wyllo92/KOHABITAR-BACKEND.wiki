@@ -129,3 +129,7 @@ Pruebas unitarias, usabilidad, responsividad.
 * Fase 6: Entrega y Documentación
 
 Documentación técnica, manuales de usuario y entrega del producto final.
+
+
+📚 Plan de implantación
+[Plan de migración de datos](https://docs.google.com/document/d/1eEXFaw5LFBvh4XTDZedlvd7RfnoS5Glnr4o8tsTOLtU/edit?usp=sharing)
