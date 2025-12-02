@@ -130,9 +130,17 @@ Pruebas unitarias, usabilidad, responsividad.
 
 Documentación técnica, manuales de usuario y entrega del producto final.
 
+
+🧪Calidad del Sistema
+
+[Documentación API](https://documenter.getpostman.com/view/45716216/2sB34cnh9h#a447ef68-b815-43b4-b702-2b517b71062f)
+
+
+
 📘Manual
 
 [Manual de instalación Maquina Virtual](https://docs.google.com/document/d/1zRK8GwFzqjkQ5gK13KoK7xl3XzJN7kGIZ9RYStxxb8I/edit?usp=sharing)
+
 
 
 📚 Plan de implantación
@@ -148,3 +156,8 @@ Documentación técnica, manuales de usuario y entrega del producto final.
 * [Plan de migración de datos](https://docs.google.com/document/d/1eEXFaw5LFBvh4XTDZedlvd7RfnoS5Glnr4o8tsTOLtU/edit?usp=sharing)
 
 * [Plan de pruebas](https://docs.google.com/document/d/1pl_NIlSf2fz5kfmQdIN8Br-RY5SgFiwkQn_cLIOoqgY/edit?usp=sharing)
+
+
+🏛️Documento de arquitectura
+
+[Documento de Arquitectura del Sistema (DAS)](https://docs.google.com/document/d/1dXMCQjnEEstLSI7mh694jltnOH09ktHSm7AIVBRPl_U/edit?usp=sharing)
