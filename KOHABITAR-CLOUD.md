@@ -131,20 +131,21 @@ Pruebas unitarias, usabilidad, responsividad.
 Documentación técnica, manuales de usuario y entrega del producto final.
 
 
-📑 Documentación Técnica
+# 📑 Documentación Técnica
 
-🔧 Especificaciones Técnicas
+
+### 🔧 Especificaciones Técnicas
 
 
 * [Especificaciones técnicas web](https://docs.google.com/document/d/1sS2_vyvkxJ1o90l4rT6aub_t1rg6H3R2/edit?usp=sharing&ouid=117601407263796934548&rtpof=true&sd=true)
 
 
-👤 Casos de uso
+### 👤 Casos de uso
 
 [Casos de uso extendido](https://docs.google.com/document/d/1B_0MJfqb6_IX69w5miJtyIEl4xfyVBgg/edit?usp=sharing&ouid=117601407263796934548&rtpof=true&sd=true)
 
 
-🧭 Diagramas del Proyecto
+### 🧭 Diagramas del Proyecto
 
 * [Diagrama de despliegue](https://docs.google.com/document/d/1PoJcDSeSX5GBZvDdivvGWhY5apIpHFG5irstlvs4fOk/edit?usp=sharing)
 
@@ -153,21 +154,25 @@ Documentación técnica, manuales de usuario y entrega del producto final.
 * [Diagrama de casos de uso](https://drive.google.com/file/d/1qzmH3w6NMD8DInXawh6PAGrCVdCALT4G/view?usp=sharing)
 
 
-🧪Calidad del Sistema
-
-* [Lista de chequeo iso 25010](https://docs.google.com/spreadsheets/d/1vommyRqA_AfGS1mru7Zs84IdOswbs39nL34AC5Hi4yo/edit?usp=sharing)
-
 * [Documentación API](https://documenter.getpostman.com/view/45716216/2sB34cnh9h#a447ef68-b815-43b4-b702-2b517b71062f)
 
 
+### 🧪Calidad del Sistema
 
-📘Manual
+* [Lista de chequeo iso 25010](https://docs.google.com/spreadsheets/d/1vommyRqA_AfGS1mru7Zs84IdOswbs39nL34AC5Hi4yo/edit?usp=sharing)
 
-* [Manual de instalación Maquina Virtual](https://docs.google.com/document/d/1zRK8GwFzqjkQ5gK13KoK7xl3XzJN7kGIZ9RYStxxb8I/edit?usp=sharing)
+* [Reporte de evaluacion](https://docs.google.com/document/d/1oaRgUf88UPuAmF_trUxw6FWxRpj8xIHr21sv_0S-iJI/edit?usp=sharing)
+
+* [Matriz de riesgo](https://docs.google.com/document/d/1_F5PXHandoQkAZEDfwN-Ivy6ntXjH4XJ3d02ApNI1qI/edit?usp=sharing)
+
+
+### 📘Manual
+
+* [Manual de instalación](https://docs.google.com/document/d/1zRK8GwFzqjkQ5gK13KoK7xl3XzJN7kGIZ9RYStxxb8I/edit?usp=sharing)
 
 
 
-📚 Plan de implantación
+### 📚 Plan de implantación
 
 * [Inventario de condiciones del sistema](https://docs.google.com/document/d/1l2_F-Yx8xd94wr8P4B_VONjwbksVbtVfRVV4-MGG6q4/edit?usp=sharing)
 
@@ -180,6 +185,8 @@ Documentación técnica, manuales de usuario y entrega del producto final.
 * [Plan de migración de datos](https://docs.google.com/document/d/1eEXFaw5LFBvh4XTDZedlvd7RfnoS5Glnr4o8tsTOLtU/edit?usp=sharing)
 
 * [Plan de pruebas](https://docs.google.com/document/d/1pl_NIlSf2fz5kfmQdIN8Br-RY5SgFiwkQn_cLIOoqgY/edit?usp=sharing)
+
+* [Plan de respaldo](https://docs.google.com/document/d/1QrVecZ3WJV8bctw8a52aTHHBwYTgvZ9v1eTCQd6LLlA/edit?usp=sharing)
 
 
 🏛️Documento de arquitectura
