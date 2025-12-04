@@ -188,6 +188,8 @@ Documentación técnica, manuales de usuario y entrega del producto final.
 
 * [Plan de respaldo](https://docs.google.com/document/d/1QrVecZ3WJV8bctw8a52aTHHBwYTgvZ9v1eTCQd6LLlA/edit?usp=sharing)
 
+* [Plan de capacitación y formación](https://docs.google.com/document/d/12yBdYVSCaGvtVeJcLYEcI0tY62yX7rcbpLIwFceSTos/edit?usp=sharing)
+
 
 🏛️Documento de arquitectura
 
