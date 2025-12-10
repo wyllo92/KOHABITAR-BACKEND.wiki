@@ -144,6 +144,8 @@ Documentación técnica, manuales de usuario y entrega del producto final.
 
 [Casos de uso extendido](https://docs.google.com/document/d/1B_0MJfqb6_IX69w5miJtyIEl4xfyVBgg/edit?usp=sharing&ouid=117601407263796934548&rtpof=true&sd=true)
 
+[Requerimientos funcionales/no funcionales](https://docs.google.com/spreadsheets/d/1Kw-tSGO4-uX20W48nJ60U3jOhJ3QWFTR/edit?usp=sharing&ouid=117601407263796934548&rtpof=true&sd=true)
+
 
 ### 🧭 Diagramas del Proyecto
 
