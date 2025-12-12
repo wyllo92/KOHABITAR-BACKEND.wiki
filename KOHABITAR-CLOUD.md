@@ -149,7 +149,7 @@ Documentación técnica, manuales de usuario y entrega del producto final.
 
 ### 🧭 Diagramas del Proyecto
 
-* [Diagrama de despliegue](https://docs.google.com/document/d/1PoJcDSeSX5GBZvDdivvGWhY5apIpHFG5irstlvs4fOk/edit?usp=sharing)
+* [Diagrama de despliegue](https://drive.google.com/drive/folders/1z6xjuoA75pUnXL-WDOW4RfOGwsEzmfYL?dmr=1&ec=wgc-drive-globalnav-goto)
 
 * [Diagrama de clases](https://drive.google.com/file/d/1W9Qo_l4IE6XocFXEWUltpUrYaT_f0-Vh/view?usp=sharing)
 
